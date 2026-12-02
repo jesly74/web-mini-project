@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Information Center</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #eef3ff;
+            color: #333;
+        }
+
+        header {
+            background: #49377d;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background: #30245c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: #aee5ff;
+        }
+
+        .container {
+            display: flex;
+            margin: 25px;
+            gap: 20px;
+        }
+
+        aside {
+            background: #d8e8ff;
+            padding: 20px;
+            width: 25%;
+            border-radius: 10px;
+        }
+
+        aside h3 {
+            color: #49377d;
+        }
+
+        aside a {
+            display: block;
+            color: #30245c;
+            text-decoration: none;
+            padding: 10px;
+        }
+
+        main {
+            background: white;
+            padding: 25px;
+            width: 75%;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #49377d;
+        }
+
+        .cards {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #e6f5ff;
+            padding: 18px;
+            border-radius: 10px;
+            flex: 1;
+            border-bottom: 4px solid #6553a3;
+        }
+
+        .card h3 {
+            color: #49377d;
+        }
+
+        .tips {
+            background: #f0eaff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #30245c;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            aside, main {
+                width: auto;
+            }
+
+            .cards {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Health Information Center</h1>
+        <p>Learn More About Health and Wellness</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#health">Health Topics</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <aside>
+            <h3>Health Categories</h3>
+            <a href="#nutrition">Nutrition</a>
+            <a href="#fitness">Physical Fitness</a>
+            <a href="#mental">Mental Wellness</a>
+            <a href="#prevention">Disease Prevention</a>
+        </aside>
+
+        <main id="home">
+
+            <h2>Welcome to Health Information</h2>
+
+            <p>
+                Health information helps people understand their
+                body, maintain healthy habits and prevent diseases.
+                Good health is important for a happy life.
+            </p>
+
+            <section id="health">
+                <h2>Important Health Topics</h2>
+
+                <div class="cards">
+
+                    <div class="card" id="nutrition">
+                        <h3>Nutrition</h3>
+                        <p>
+                            A balanced diet provides essential
+                            nutrients for the body.
+                        </p>
+                    </div>
+
+                    <div class="card" id="fitness">
+                        <h3>Fitness</h3>
+                        <p>
+                            Regular physical activity supports
+                            strength and overall health.
+                        </p>
+                    </div>
+
+                    <div class="card" id="mental">
+                        <h3>Mental Wellness</h3>
+                        <p>
+                            Proper rest and relaxation support
+                            emotional well-being.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="tips" id="tips">
+                <h2>Daily Health Tips</h2>
+                <ul>
+                    <li>Drink enough water.</li>
+                    <li>Eat fresh fruits and vegetables.</li>
+                    <li>Maintain regular sleep habits.</li>
+                    <li>Stay physically active.</li>
+                    <li>Maintain personal hygiene.</li>
+                </ul>
+            </section>
+
+            <section id="prevention">
+                <h2>Disease Prevention</h2>
+                <p>
+                    Regular health checkups, vaccination,
+                    cleanliness and healthy habits can help
+                    prevent many diseases.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Information</h2>
+                <p>Email: healthinfo@example.com</p>
+                <p>Phone: 9876543210</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>Health Information Center</p>
+        <p>Stay Healthy and Stay Informed</p>
+    </footer>
+
+</body>
+</html>
